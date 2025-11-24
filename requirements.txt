@@ -1,0 +1,6 @@
+streamlit
+requests
+sentence-transformers
+faiss-cpu
+beautifulsoup4
+lxml
